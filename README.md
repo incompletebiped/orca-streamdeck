@@ -26,7 +26,7 @@ One key per workspace, coloured by what its agent is doing. Tap a key to go to t
 <a href="#how-it-works">How it works</a>
 </p>
 
-<img src="images/cover.jpg" width="830" alt="A Stream Deck whose keys show one project each with its agent's logo and state">
+<img src="docs/media/cover.png" width="830" alt="A Stream Deck whose keys show one project each with its agent's logo and state">
 
 </div>
 
