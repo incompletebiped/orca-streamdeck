@@ -298,7 +298,7 @@ macOS or `%APPDATA%\Elgato\StreamDeck\Plugins\...` on Windows. To hand the plugi
 
 ## Roadmap
 
-- Agent terminal preview on the deck's screen via `terminal.read`.
+See [ROADMAP.md](ROADMAP.md).
 
 ## License
 
